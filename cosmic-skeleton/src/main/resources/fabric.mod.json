@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmicskeleton",
+  "version": "${version}",
+  "name": "Cosmic Skeleton",
+  "description": "Skin de esqueleto com ossos animados no estilo cósmico da armadura do Infinito (Avaritia).",
+  "authors": ["Você"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.cosmicskeleton.CosmicSkeletonClient"]
+  },
+  "mixins": ["cosmicskeleton.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
